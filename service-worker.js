@@ -2,9 +2,10 @@
 // Copyright (c) 2026 Daniel Enki (DanielEnki420). Lizenziert unter Apache-2.0 — siehe LICENSE.
 // Echtes Offline-PWA: cacht die App-Shell. API-Calls werden nie gecacht.
 
-const CACHE = 'katzen-v4.1.0';
+const CACHE = 'katzen-v4.1.1';
 // Relative URLs → funktionieren unter beiden Scopes (GitHub /katzen-analyzer/ und Pi5 /)
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'kater.jpg'];
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'kater.jpg',
+               'icons/favicon-32.png', 'icons/favicon-64.png', 'icons/apple-touch-icon.png', 'icons/kater-192.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(
